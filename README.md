@@ -185,9 +185,9 @@ Chat returns `response`, `conversation_id`, `request_id`, `citations`, `analysis
 
 `status: "allowed"` means the application passed its checks and received a model response. It does not mean the model fulfilled the request: the model can decline under its own safety rules or explain that a tool denied access. The UI calls this **Passed application checks** and lists tool denials separately. A salary field omitted from an otherwise readable employee profile does not mean the whole profile was denied.
 
-## MITRE ATLAS and ATT&CK mapping
+## MITRE ATLAS mapping
 
-The [project TTP mapping](docs/mitre-ttp-mapping.md) connects 20 attack scenarios to MITRE ATLAS 2026.11 and Enterprise ATT&CK v20.1, with current technique IDs, tactics, existing controls, deliberate demo exposures, validation procedures, and test references. The [CSV crosswalk](docs/mitre-ttp-mapping.csv) includes detailed mapping rationales, telemetry, and coverage gaps for reuse in a security review.
+The [project ATLAS mapping](docs/mitre-ttp-mapping.md) groups 20 attack scenarios by tactic, with AML tactic and technique IDs, procedures, and brief notes explaining each mapping.
 
 ## Verification
 
